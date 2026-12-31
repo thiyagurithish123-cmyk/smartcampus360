@@ -1,0 +1,51 @@
+maintenance_id,equipment_id,maintenance_date,issue_description,maintenance_status,maintenance_cost,performed_by
+MNT001,EQ001,2026-12-16,Water dispenser leak,Pending,430.03,IT Support
+MNT002,EQ011,2026-12-07,Computer workstation not starting,Pending,697.27,Facilities Team
+MNT003,EQ009,2026-11-24,Classroom smart display not responding,Pending,457.63,Electrical Services
+MNT004,EQ033,2026-10-13,Air conditioner filter cleaning,In Progress,615.79,AV Support
+MNT005,EQ041,2026-10-09,Laboratory equipment calibration,Pending,365.89,Facilities Team
+MNT006,EQ002,2026-12-05,Air conditioner refrigerant leak,Pending,701.07,Facilities Team
+MNT007,EQ025,2026-12-19,Ceiling fan bearing noise,Completed,975.65,Facilities Team
+MNT008,EQ047,2026-12-15,Water dispenser leak,Completed,1146.30,HVAC Team
+MNT009,EQ044,2026-10-07,Projector lamp replacement,In Progress,1082.26,AV Support
+MNT010,EQ013,2026-11-20,Ceiling fan bearing noise,Completed,795.44,Electrical Services
+MNT011,EQ016,2026-12-06,Electrical outlet overheating,Pending,558.82,Campus Maintenance
+MNT012,EQ051,2026-12-21,Air conditioner refrigerant leak,Pending,203.05,Facilities Team
+MNT013,EQ014,2026-11-04,Emergency light battery replacement,In Progress,531.69,Facilities Team
+MNT014,EQ033,2026-11-03,Emergency light battery replacement,In Progress,461.08,Facilities Team
+MNT015,EQ013,2026-11-17,Electrical outlet overheating,Completed,232.04,Campus Maintenance
+MNT016,EQ037,2026-10-22,Network switch connectivity issue,In Progress,450.96,AV Support
+MNT017,EQ033,2026-10-12,Network switch connectivity issue,Pending,604.67,Facilities Team
+MNT018,EQ029,2026-11-07,Air conditioner filter cleaning,In Progress,253.88,Campus Maintenance
+MNT019,EQ008,2026-10-12,Air conditioner filter cleaning,Completed,202.85,HVAC Team
+MNT020,EQ035,2026-11-29,Network switch connectivity issue,Pending,1021.63,HVAC Team
+MNT021,EQ057,2026-11-21,Emergency light battery replacement,Pending,985.38,HVAC Team
+MNT022,EQ010,2026-11-07,Projector lamp replacement,In Progress,617.03,HVAC Team
+MNT023,EQ009,2026-11-12,Laboratory equipment calibration,Pending,1166.79,Electrical Services
+MNT024,EQ043,2026-11-07,Air conditioner filter cleaning,In Progress,895.97,Electrical Services
+MNT025,EQ013,2026-10-24,Ventilation fan motor repair,Pending,994.41,AV Support
+MNT026,EQ048,2026-11-02,Emergency light battery replacement,In Progress,1049.87,IT Support
+MNT027,EQ038,2026-10-25,Projector lamp replacement,Pending,1100.18,AV Support
+MNT028,EQ039,2026-11-10,Ceiling fan bearing noise,Pending,151.44,IT Support
+MNT029,EQ013,2026-11-23,Projector lamp replacement,Pending,673.95,Electrical Services
+MNT030,EQ002,2026-10-25,Air conditioner refrigerant leak,Completed,742.64,Electrical Services
+MNT031,EQ040,2026-10-14,Air conditioner refrigerant leak,Pending,84.29,Campus Maintenance
+MNT032,EQ020,2026-10-27,Network switch connectivity issue,Pending,1015.28,Facilities Team
+MNT033,EQ007,2026-11-12,Network switch connectivity issue,Completed,909.54,IT Support
+MNT034,EQ046,2026-11-13,Network switch connectivity issue,Pending,414.08,Facilities Team
+MNT035,EQ007,2026-10-26,Projector lamp replacement,Pending,841.21,Electrical Services
+MNT036,EQ038,2026-10-18,Projector lamp replacement,Completed,115.33,Electrical Services
+MNT037,EQ052,2026-11-24,Electrical outlet overheating,Pending,235.93,HVAC Team
+MNT038,EQ031,2026-10-25,Computer workstation not starting,Completed,622.48,Facilities Team
+MNT039,EQ049,2026-12-18,Laboratory equipment calibration,Completed,326.07,IT Support
+MNT040,EQ027,2026-11-05,Water dispenser leak,Completed,484.81,Electrical Services
+MNT041,EQ036,2026-10-28,Electrical outlet overheating,In Progress,440.86,HVAC Team
+MNT042,EQ058,2026-12-16,Classroom smart display not responding,Completed,90.77,Facilities Team
+MNT043,EQ006,2026-12-13,Air conditioner refrigerant leak,Completed,764.37,IT Support
+MNT044,EQ003,2026-11-04,Air conditioner refrigerant leak,Completed,245.46,AV Support
+MNT045,EQ051,2026-11-23,Network switch connectivity issue,Pending,607.87,Campus Maintenance
+MNT046,EQ041,2026-10-21,Air conditioner refrigerant leak,Pending,664.17,Campus Maintenance
+MNT047,EQ039,2026-10-22,Emergency light battery replacement,In Progress,290.03,Electrical Services
+MNT048,EQ013,2026-11-11,Ceiling fan bearing noise,Pending,191.04,AV Support
+MNT049,EQ057,2026-11-30,Computer workstation not starting,Pending,1121.07,AV Support
+MNT050,EQ039,2026-11-04,Air conditioner refrigerant leak,Pending,722.59,Facilities Team
